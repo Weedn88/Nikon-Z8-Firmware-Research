@@ -1,2 +1,29 @@
-# Nikon-Z8-Firmware-Research
-Nikon Z8 firmware reverse engineering, architecture analysis and patch validation
+# Nikon Z8 Firmware Research
+
+Nikon Z8 firmware reverse engineering, architecture analysis and patch validation.
+
+Independent research into Nikon Z8 firmware architecture, compatibility of community firmware modifications, and reproducible offline validation. This is not an installable firmware distribution and is not affiliated with Nikon or upstream developers.
+
+## Documentation
+
+- [Research status](research/README.md)
+- [C3.11 firmware memory map](memory-map/c311-eg.md)
+- [NVMe relocation](nvme-relocation/README.md)
+- [EXPEED-7 IPU models](expeed7/README.md)
+- [Patch integration](integration/README.md)
+- [Validation](validation/README.md)
+- [Upstream sources and attribution](UPSTREAM.md)
+- [Roadmap](ROADMAP.md)
+- [Changelog](CHANGELOG.md)
+
+## Current status
+
+The NVMe relocation candidate has been verified offline. This does not establish combined video and RAW write safety on camera hardware. No custom combined firmware is released or approved for installation.
+
+The initial documentation is based on dated project records from 2026-12-10; original scripts, diffs and raw test reports are pending import and review. Published upstream results are distinguished from this project's own observations.
+
+## Distribution policy
+
+Do not commit Nikon firmware packages, decrypted images, proprietary model binaries, patched firmware, credentials or private logs. Obtain the original firmware separately from Nikon. Any later source imports must preserve their applicable licenses and attribution; see [Upstream](UPSTREAM.md). A repository-wide license has not yet been selected.
+
+Firmware modification can cause data loss, card corruption or permanent camera malfunction. Offline verification is not a hardware safety guarantee.
