@@ -1,0 +1,13 @@
+# Upstream references
+
+This independent research builds upon existing community reverse engineering. It does not claim authorship of the upstream firmware patches or optimized IPU models.
+
+| Project | Reference |
+| --- | --- |
+| [XinmiaoZhao/NikonFirmwarePatch](https://github.com/XinmiaoZhao/NikonFirmwarePatch) | [v0.5.1](https://github.com/XinmiaoZhao/NikonFirmwarePatch/tree/v0.5.1), commit `25fefa1e17f321ee285bea77b3c54427f9912e4b` (project reference) |
+| [Born2Ski/NikonFirmwarePatch](https://github.com/Born2Ski/NikonFirmwarePatch) | [v17.4 research baseline](https://github.com/Born2Ski/NikonFirmwarePatch/commit/3fe63f9ef40e5b8aa2ff25889b87a9ab5f314b82), firmware 03.12.j9 |
+| [YCX81/expeed7-models](https://github.com/YCX81/expeed7-models) | [Recorded model baseline](https://github.com/YCX81/expeed7-models/commit/08e6d804f55f801889101e92c9fe59603604f932) |
+| [YCX81/z8-qemu](https://github.com/YCX81/z8-qemu/tree/codex/e7-neural-research/research/e7) | EXPEED-7 architecture research |
+| [J-X-C-Z/Z63-Ultra](https://github.com/J-X-C-Z/Z63-Ultra/tree/main/core/ipu_models) | Related Z6 III IPU model replacement research |
+
+References are recorded in the project notes; check availability and exact revisions before reproduction. Preserve upstream copyright notices and applicable licenses on any future source import. No third-party source or firmware binaries are distributed in this initial documentation.
