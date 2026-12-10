@@ -1,0 +1,25 @@
+# Proprietary firmware and generated binary artifacts
+*.bin
+*.BIN
+*.elf
+*.o
+*.obj
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.nef
+*.NEF
+# Local environments and private configuration
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.DS_Store
+# Generated output and private material
+build/
+dist/
+private/
+original-firmware/
