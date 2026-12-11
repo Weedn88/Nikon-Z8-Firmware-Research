@@ -10,4 +10,6 @@ This independent research builds upon existing community reverse engineering. It
 | [YCX81/z8-qemu](https://github.com/YCX81/z8-qemu/tree/codex/e7-neural-research/research/e7) | EXPEED-7 architecture research |
 | [J-X-C-Z/Z63-Ultra](https://github.com/J-X-C-Z/Z63-Ultra/tree/main/core/ipu_models) | Related Z6 III IPU model replacement research |
 
+The runtime comparison used [WonderLantern/z8-qemu](https://github.com/WonderLantern/z8-qemu) with QEMU 11.1.1. Exact local emulator revision pending import. See [build inputs](BUILD.md) for the toolkit, Nikon download and checksum links. NikonFirmwarePatch v0.5.1 identifies its source and self-compiled patches as GPL-3.0-only; preserve its LICENSE and NOTICE on eligible imports. Review other components separately.
+
 References are recorded in the project notes; check availability and exact revisions before reproduction. Preserve upstream copyright notices and applicable licenses on any future source import. No third-party source or firmware binaries are distributed in this initial documentation.

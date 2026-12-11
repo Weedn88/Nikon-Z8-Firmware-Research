@@ -10,7 +10,11 @@ The repository is a research archive, not a commitment to develop or install an 
 - [ ] Inventory original scripts, diffs, logs and tests with provenance.
 - [ ] Verify applicable licenses before publishing source material.
 - [ ] Reconcile historical configurations and exact source revisions.
-- [ ] Add independently reproducible offline checks where evidence permits.
+- [x] Record 15-profile independent checks, experimental package and QEMU observations.
+- [x] Link pinned upstream inputs and document build provenance.
+- [ ] Import and audit integration diffs, full corresponding source as applicable, tests and experimental review wrapper.
+- [ ] Independently reproduce candidate and publish complete build procedure.
+- [ ] Controlled photo/movie emulator tests and recovery research before any hardware test.
 - [ ] Document remaining runtime questions without treating them as resolved.
 
 No future experimental build, camera installation or upstream submission is authorized by this roadmap.

@@ -23,3 +23,9 @@ build/
 dist/
 private/
 original-firmware/
+
+# Extracted MAIN and emulator output
+*.bi
+*.ppm
+*.raw
+*.log

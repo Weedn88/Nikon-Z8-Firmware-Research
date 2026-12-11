@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-11 — Combined candidate, runtime and build provenance
+
+- Corrected five-model AF selection (bird V2 only).
+- Recorded 15-profile checks, experimental 04.08.x8 package and matching stock/candidate QEMU symptoms.
+- Linked pinned build inputs, added build guide and source import plan.
+- Source archive, license review and raw evidence still pending; no binary release or camera approval.
+
 ## 2026-12-10 — Initial documentation
 
 - Established independent research scope and upstream attribution.

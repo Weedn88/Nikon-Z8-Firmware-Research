@@ -14,7 +14,7 @@ Recorded native payload locations (MAIN-relative file offsets):
 
 The optimized model files were reported to contain a 64-byte Z8M1 container header. The intended approach preserves native resource headers and surrounding firmware data, replacing only the validated model payload. These offsets and format findings are recorded research references; independently confirm them against the exact MAIN image and resource table before any integration.
 
-A five-model offline test run reported 16/16 tests passing on 2026-12-10. The latest recorded project requirement, however, narrowed selection to PCNNP744_V2 only (bird detection). Therefore this test result is not evidence that the final single-model configuration was implemented or validated.
+A five-model offline test run reported 16/16 tests passing on 2026-12-10. The final selection includes PCNNP700 (people), PCNNP740 (animals), PCNNP744_V2 (birds), PCNNP750 (vehicles), and PCNNP754 (aircraft). V2-only applies to the bird model version, not the number of models; PCNNP744_V3 is excluded. All five models were checked across 15 feature profiles and included in 04.08.x8. AF performance remains untested on camera.
 
 No project-specific AF firmware installation or hardware test is claimed. [Upstream issue #2](https://github.com/YCX81/expeed7-models/issues/2) contains separately attributed reports of model replacement on a Z8.
 
