@@ -1,5 +1,7 @@
 # Source archive audit — 2026-12-11
 
+Historical first-export audit. Missing CLI source assets and AF metadata listed below were subsequently resolved in the [supplement audit](source-supplement-2026-12-11.md).
+
 The owner supplied a selected local research archive (1,677,653 bytes, SHA-256 `4d63acc62d051da20967dd34e1400570e33749b16757015e737efe40a8334166`). The ZIP integrity check passed, and all 231 listed member SHA-256 hashes matched. The archive itself is private review material, not distributed here.
 
 ## Verified against supplied records

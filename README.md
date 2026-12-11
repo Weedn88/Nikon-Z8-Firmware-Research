@@ -7,6 +7,8 @@ Independent research into Nikon Z8 firmware architecture, compatibility of commu
 ## Documentation
 
 - [Build and reproduction guide](BUILD.md)
+- [Supplement and reconstruction audit](validation/source-supplement-2026-12-11.md)
+- [Source overlay hashes](integration/SOURCE-OVERLAY.sha256)
 - [Source archive audit](validation/source-archive-audit-2026-12-11.md)
 - [Source import plan](integration/SOURCE-IMPORT.md)
 - [Combined candidate validation](validation/2026-12-11-combined-candidate.md)

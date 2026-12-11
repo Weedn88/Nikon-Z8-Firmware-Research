@@ -41,6 +41,8 @@ This checks the upstream input, not our combined configuration. See the [origina
 
 ## 3. Our additional integration layer
 
+The supplementary archive resolved all 44 previously unclassified CLI assets: 43 match recorded upstream identities, one is an additional local include. The CLI inventory comprises 32 overlay files, 171 upstream identities and 21 compiled units. Eighteen compiled hashes match v0.5.1; NVMe, pre-capture and pre-capture-menu require separate matching units. See the [supplement audit](validation/source-supplement-2026-12-11.md) and [overlay hash list](integration/SOURCE-OVERLAY.sha256). The required AF metadata is now available privately, but actual model binaries remain external. The ordinary build gates are retained.
+
 The recorded local composer is under integration/combined in the original working archive. It is not yet present in this public repository. Required work includes:
 
 - Relocated NVMe module, compiled-resource manifest and exported symbols.

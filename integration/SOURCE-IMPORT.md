@@ -26,3 +26,7 @@ The pinned NikonFirmwarePatch v0.5.1 README identifies its source and self-compi
 Do not upload original or modified Nikon firmware, extracted MAIN/EG, proprietary model files, private logs, credentials or generated emulator fixtures. A source diff containing third-party code or proprietary material also requires review. Obtain resources directly from upstream where appropriate.
 
 Complete the targeted source and metadata export, then audit and import eligible code, tests, build wrapper, source provenance and sanitized verification reports. Publish an exact build guide only after successful reconstruction. Until then this is a documented experiment, not a self-contained builder.
+
+## Supplement resolved (2026-12-11)
+
+See the [supplement audit](../validation/source-supplement-2026-12-11.md) and [32-file overlay identities](SOURCE-OVERLAY.sha256). A compact private source kit is staged for review; 43 formerly missing CLI assets match recorded upstream hashes, and the extra include is present. Public source files remain pending import. A source reconstruction must preserve the original notices, all source identities, and the separately pinned binaries.

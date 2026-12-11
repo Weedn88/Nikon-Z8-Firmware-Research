@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-11 — Supplement reconciliation
+
+- Resolved 44 CLI resource identities and missing AF metadata in private review.
+- Recorded all 32 overlay source hashes and 124 matching compiled-manifest source references.
+- Identified three compiled units that cannot be taken unchanged from v0.5.1.
+- Preserved historical source lineage and open validation gates.
+
 ## 2026-12-11 — Source archive audit
 
 - Checked ZIP integrity and all 231 member identities.

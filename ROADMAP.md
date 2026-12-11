@@ -7,7 +7,9 @@ The repository is a research archive, not a commitment to develop or install an 
 - [x] Document the recorded NVMe relocation and limitations.
 - [x] Record AF research and composition status.
 - [x] Inspect selected local source archive and verify member hashes.
-- [ ] Complete missing CLI source assets, model metadata and build-wrapper provenance.
+- [x] Reconcile missing CLI source assets and AF metadata against the supplementary archive.
+- [ ] Import reviewed source overlay and complete historical build-wrapper provenance.
+- [ ] Verify reconstruction and three nonmatching compiled units against exact hashes.
 - [ ] Inventory original scripts, diffs, logs and tests with provenance.
 - [ ] Verify applicable licenses before publishing source material.
 - [ ] Reconcile historical configurations and exact source revisions.
