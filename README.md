@@ -7,6 +7,7 @@ Independent research into Nikon Z8 firmware architecture, compatibility of commu
 ## Documentation
 
 - [Build and reproduction guide](BUILD.md)
+- [Source archive audit](validation/source-archive-audit-2026-12-11.md)
 - [Source import plan](integration/SOURCE-IMPORT.md)
 - [Combined candidate validation](validation/2026-12-11-combined-candidate.md)
 - [QEMU reference comparison](validation/qemu-reference-2026-12-11.md)
@@ -24,7 +25,7 @@ Independent research into Nikon Z8 firmware architecture, compatibility of commu
 
 As of 2026-12-11, combined candidate 04.08.x8 passed recorded independent offline package validation and 15 feature profile checks with five AF models. Its MAIN reached the native photo menu in QEMU using a diagnostic model. Stock and candidate subsequently showed matching visible and diagnostic symptoms. Physical boot, updater acceptance and runtime compatibility remain unverified. No custom combined firmware is released or approved for installation.
 
-The initial documentation is based on dated project records through 2026-12-11; original scripts, diffs and raw test reports are pending import and review. Published upstream results are distinguished from this project's own observations.
+The initial documentation is based on dated project records through 2026-12-11; a selected private source archive and original reports have now been inspected; public source import remains pending. Published upstream results are distinguished from this project's own observations.
 
 ## Distribution policy
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-11 — Source archive audit
+
+- Checked ZIP integrity and all 231 member identities.
+- Confirmed recorded validation results and pinned emulator commit.
+- Identified missing source/resource inputs and AF metadata; no unreviewed code or private logs published.
+
 ## 2026-12-11 — Combined candidate, runtime and build provenance
 
 - Corrected five-model AF selection (bird V2 only).

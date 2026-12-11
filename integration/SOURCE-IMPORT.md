@@ -1,6 +1,6 @@
 # Source import and provenance plan
 
-The local source tree and raw reports are required to make the combined experiment independently reproducible. Do not invent replacements from the summary or publish unreviewed full archives.
+A selected private source archive was inspected; see [archive audit](../validation/source-archive-audit-2026-12-11.md) for precise missing dependencies. The local source tree and raw reports are required to make the combined experiment independently reproducible. Do not invent replacements from the summary or publish unreviewed full archives.
 
 | Local component (relative to integration/combined) | Purpose |
 | --- | --- |
@@ -25,4 +25,4 @@ The pinned NikonFirmwarePatch v0.5.1 README identifies its source and self-compi
 
 Do not upload original or modified Nikon firmware, extracted MAIN/EG, proprietary model files, private logs, credentials or generated emulator fixtures. A source diff containing third-party code or proprietary material also requires review. Obtain resources directly from upstream where appropriate.
 
-Once the original local archive is provided, audit and import eligible code, tests, build wrapper, source provenance and sanitized verification reports, then publish an exact build guide. Until then this is a documented experiment, not a self-contained builder.
+Complete the targeted source and metadata export, then audit and import eligible code, tests, build wrapper, source provenance and sanitized verification reports. Publish an exact build guide only after successful reconstruction. Until then this is a documented experiment, not a self-contained builder.

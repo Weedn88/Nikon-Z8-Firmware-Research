@@ -1,6 +1,6 @@
 # Build and reproduction guide
 
-Status: upstream inputs verified from the pinned upstream documentation; combined build procedure recorded from local research. The complete integration source and reproduction scripts have not yet been imported here. This is not a ready-to-run combined firmware release.
+Status: upstream inputs verified from the pinned upstream documentation; combined build procedure recorded from local research. A selected private source archive has been audited; the complete integration source and reproduction scripts have not yet been imported here. See [archive audit](validation/source-archive-audit-2026-12-11.md). This is not a ready-to-run combined firmware release.
 
 ## 1. Pinned upstream inputs
 
@@ -11,7 +11,7 @@ Status: upstream inputs verified from the pinned upstream documentation; combine
 | Reviewed prebuilt modules | [v0.5.1 toolkit ZIP](https://github.com/XinmiaoZhao/NikonFirmwarePatch/releases/download/v0.5.1/NikonFirmwarePatch-v0.5.1-toolkit.zip) and [checksums](https://github.com/XinmiaoZhao/NikonFirmwarePatch/releases/download/v0.5.1/SHA256SUMS.txt) |
 | NVMe and writer research baseline | [Born2Ski pinned commit](https://github.com/Born2Ski/NikonFirmwarePatch/commit/3fe63f9ef40e5b8aa2ff25889b87a9ab5f314b82) |
 | AF resources | [YCX81 pinned model repository](https://github.com/YCX81/expeed7-models/tree/08e6d804f55f801889101e92c9fe59603604f932) |
-| Runtime tests | [WonderLantern/z8-qemu](https://github.com/WonderLantern/z8-qemu), QEMU 11.1.1; exact local emulator revision pending import |
+| Runtime tests | [WonderLantern/z8-qemu](https://github.com/WonderLantern/z8-qemu), QEMU 11.1.1; local emulator commit `d50b07dbaeebae45b2cff936e5bfcd85251ac1fd` |
 
 Use the released toolkit rather than assuming a source clone contains its prebuilt resources. Obtain Nikon firmware separately under Nikon's terms. See [attribution](UPSTREAM.md).
 
@@ -28,7 +28,7 @@ FW="$HOME/Downloads/Z_8_0311.bin"
 printf '%s  %s\n' d67413c2ede6b9ce8887175f20700bd9fbad2a973a4820968c45503d15d80d96 "$FW" | shasum -a 256 -c
 ```
 
-Check the toolkit ZIP against its upstream SHA256SUMS.txt before extracting. In the extracted toolkit directory (Python 3.10+ per upstream):
+Check the toolkit ZIP against its upstream SHA256SUMS.txt before extracting. The archived local toolkit identity was `671121880acbd42d21aa1deb967e616b36cfae842d137e9df2b8e4ef51d8b979`. In the extracted toolkit directory (Python 3.10+ per upstream):
 
 ```sh
 python3 -m venv .venv

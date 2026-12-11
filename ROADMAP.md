@@ -6,7 +6,8 @@ The repository is a research archive, not a commitment to develop or install an 
 - [x] Document C3.11 reference identities and memory layout.
 - [x] Document the recorded NVMe relocation and limitations.
 - [x] Record AF research and composition status.
-- [ ] Import and review the local project archive.
+- [x] Inspect selected local source archive and verify member hashes.
+- [ ] Complete missing CLI source assets, model metadata and build-wrapper provenance.
 - [ ] Inventory original scripts, diffs, logs and tests with provenance.
 - [ ] Verify applicable licenses before publishing source material.
 - [ ] Reconcile historical configurations and exact source revisions.
